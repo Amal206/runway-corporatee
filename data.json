@@ -1,0 +1,462 @@
+{
+    "meta": {
+        "name": "RUNWAY Corporate v1.1",
+        "subtitle": "Modèle Neuro-Prédictif de Collaboration Intra-Groupe — Direction Achats & Contrôle de Gestion Groupe",
+        "version": "v1.1",
+        "date": "Février 2026",
+        "protocol": "RELA² — Reconnaître • Expliquer • Libérer l’autonomie • Aligner & Co-construire"
+    },
+    "lexique": [{
+            "concept": "Erreur prédictive (RPE)",
+            "definition": "Écart entre ce que le DG filiale ou le N+1 attendait et ce qui est demandé par le siège (perte d’autonomie perçue, surcharge, contrôle central)."
+        },
+        {
+            "concept": "Énergie libre",
+            "definition": "Niveau d’incertitude et de frustration accumulée entre siège et filiales. Plus elle est élevée, moins la collaboration est possible."
+        },
+        {
+            "concept": "Neuroception",
+            "definition": "Évaluation automatique et inconsciente de sécurité ou de menace dans la relation (« on me fait confiance » ou « on me contrôle »)."
+        },
+        {
+            "concept": "Menace identitaire / silo",
+            "definition": "Perception que le statut, l’autonomie ou la légitimité locale est attaquée. Principal moteur de désengagement."
+        },
+        {
+            "concept": "Profil prototypal",
+            "definition": "Organisation dominante du traitement prédictif multi-niveaux, activée contextuellement. Non figé, non diagnostique."
+        },
+        {
+            "concept": "Charge allostérique",
+            "definition": "Usure cumulative de l’organisme due aux interfaces siège/filiales (reporting, projets transverses, double hiérarchie)."
+        },
+        {
+            "concept": "Contagion relationnelle",
+            "definition": "Propagation automatique d’un état de méfiance, de fatigue ou de désengagement d’une filiale à l’autre ou vers le hiérarchique."
+        }
+    ],
+    "objectifs": [
+        "Identifier en temps réel l’erreur prédictive chez le DG filiale ou le supérieur hiérarchique",
+        "Appliquer le protocole RELA² en moins de 4 minutes lors d’un appel, d’un mail ou d’un comité",
+        "Adapter leur posture et leur langage selon les huit profils prototypaux",
+        "Libérer de l’autonomie tout en maintenant le cadre et les exigences groupe",
+        "Gérer sereinement les interactions tendues avec leur propre supérieur hiérarchique",
+        "Détecter et interrompre les trois vecteurs de contagion relationnelle en environnement matriciel",
+        "Maintenir leur propre régulation neuro-émotionnelle (Couche 0) pour éviter le burnout matriciel",
+        "Mesurer concrètement l’augmentation d’engagement des filiales et le taux de projets co-construits"
+    ],
+    "carte_empathie": {
+        "dg": [
+            "Attente implicite",
+            "Erreur prédictive",
+            "Menace identitaire / silo",
+            "Signaux de désengagement",
+            "Profil activé",
+            "Impact sur le projet / groupe"
+        ],
+        "vous": [
+            "Surprise interne",
+            "Activation propre (Couche 0)",
+            "Défense automatique",
+            "Fermeture des options",
+            "Mon état interne",
+            "Contagion en cours"
+        ]
+    },
+    "rela2": [{
+            "step": "R",
+            "title": "Reconnaître l’erreur prédictive & la menace identitaire",
+            "goal": "Réduire l’activation amygdalienne",
+            "phrases": [
+                "Je vois que cette nouvelle exigence groupe peut donner le sentiment d’une perte d’autonomie locale…",
+                "Je comprends que cela puisse ressembler à un contrôle supplémentaire."
+            ]
+        },
+        {
+            "step": "E",
+            "title": "Expliquer le cadre groupe et le « pourquoi »",
+            "goal": "Réduire l’incertitude cognitive",
+            "phrases": [
+                "Le cadre groupe existe parce que… et concrètement pour votre filiale cela signifie…",
+                "L’objectif est de sécuriser le groupe tout en préservant votre marge de manœuvre locale."
+            ]
+        },
+        {
+            "step": "L",
+            "title": "Libérer l’autonomie dans le cadre",
+            "goal": "Restaurer le sentiment de contrôle",
+            "phrases": [
+                "Nous avons deux options qui respectent vos contraintes terrain…",
+                "Quelle version vous semble la plus opérationnelle chez vous ?"
+            ]
+        },
+        {
+            "step": "A²",
+            "title": "Aligner & Co-construire",
+            "goal": "Resynchroniser les modèles prédictifs",
+            "phrases": [
+                "Comment pouvons-nous finaliser cela ensemble pour que ça marche vraiment sur le terrain ?",
+                "On valide le plan opérationnel à deux mains."
+            ]
+        }
+    ],
+    "arc5": {
+        "layers": [{
+                "name": "Activation",
+                "desc": "Neuroception : détection inconsciente de menace/sécurité"
+            },
+            {
+                "name": "Réaction",
+                "desc": "Ganglions de la base : scripts automatiques sous stress"
+            },
+            {
+                "name": "Chimie",
+                "desc": "Dopamine sociale & stress aigu : chute dopaminergique + activation sympathique"
+            },
+            {
+                "name": "Conscience",
+                "desc": "Métacognition : observation consciente de ses processus"
+            },
+            {
+                "name": "Correction",
+                "desc": "Levier RELA² : Reconnaître → Expliquer → Libérer autonomie → Aligner & co-construire"
+            }
+        ]
+    },
+    "boucles": {
+        "blocage": "Menace perçue → Script silo → Chute confiance → Activation défensive → Rigidité → Nouvelle exigence → retour à la menace.",
+        "engagement": "Menace perçue → Pause métacognitive (5 s) + Couche 0 → Reconnaître → Expliquer cadre → Libérer autonomie → Aligner & Co-construire → coopération durable."
+    },
+    "profils": [{
+            "id": "P1",
+            "name": "Protecteur du Silo",
+            "type": "principal",
+            "fondements": "Attachement évitant – Position OK/Pas OK – RAGE + schéma d’injustice.",
+            "obs": "Ton directif, interruptions, référence à « chez nous ça marche autrement », posture fermée.",
+            "non_obs": "Menace perçue sur l’autonomie locale.",
+            "declencheurs": "Nouvelle procédure groupe, reporting supplémentaire.",
+            "priority": "R (reconnaissance performance locale) + L.",
+            "script": "Je vois que vous avez déjà optimisé cela localement. Voici deux façons de répondre au besoin groupe sans alourdir votre équipe…",
+            "self_reg": "Sa défense protège la performance locale, pas contre moi."
+        },
+        {
+            "id": "P2",
+            "name": "Méfiant du Siège",
+            "type": "principal",
+            "fondements": "Attachement anxieux – BIS dominant – FEAR/PANIC – schéma d’abandon.",
+            "obs": "Questions répétées, recherche de validation, ton anxieux.",
+            "non_obs": "Peur d’être abandonné ou sur-contrôlé.",
+            "declencheurs": "Manque d’explication du « pourquoi », changement non annoncé.",
+            "priority": "E (structuration) + A².",
+            "script": "Voici exactement pourquoi le siège demande cela et ce que cela change concrètement pour vous.",
+            "self_reg": "Chaque question est une demande de sécurité, pas un manque de confiance en moi."
+        },
+        {
+            "id": "P3",
+            "name": "Désengagé Silencieux",
+            "type": "principal",
+            "fondements": "Attachement évitant/désorganisé – Immobilisation vagale – Honte/humiliation.",
+            "obs": "Silence prolongé, réponses monosyllabiques, posture fermée.",
+            "non_obs": "Effondrement cognitif, peur de l’humiliation.",
+            "declencheurs": "Exposition publique des écarts, surcharge informationnelle.",
+            "priority": "R lent + temps de réponse + A² progressif.",
+            "script": "Prenez le temps de me dire ce qui bloque vraiment chez vous.",
+            "self_reg": "Ce silence est de la détresse, pas du désintérêt. Ralentir et créer de l’espace."
+        },
+        {
+            "id": "P4",
+            "name": "Défenseur de Statut Local",
+            "type": "principal",
+            "fondements": "BAS dominant – Schéma d’humiliation – Défense identitaire.",
+            "obs": "Référence répétée à son rôle, demande d’arbitrage supérieur, volume élevé.",
+            "non_obs": "Honte masquée par la grandiosité.",
+            "declencheurs": "Traitement standardisé sans reconnaissance de son expertise locale.",
+            "priority": "R (reconnaissance influence) + L.",
+            "script": "Votre vision locale est clé pour le groupe. Voici comment on peut intégrer votre levier.",
+            "self_reg": "Son exigence protège une identité fragile. Ma reconnaissance désactive l’alarme."
+        },
+        {
+            "id": "P5",
+            "name": "Résistant Réactif",
+            "type": "principal",
+            "fondements": "Circuit émotionnel rapide – Faible inhibition préfrontale – RAGE immédiate.",
+            "obs": "Volume soudain, réaction immédiate, gestuelle large.",
+            "non_obs": "Activation amygdalienne court-circuitant le cortex.",
+            "declencheurs": "Surprise brutale, refus sans explication.",
+            "priority": "Couche 0 (agent) + L immédiat.",
+            "script": "On règle ça maintenant, ensemble. Voilà les deux options concrètes.",
+            "self_reg": "Cette activation va passer si je ne l’alimente pas. Expiration longue."
+        },
+        {
+            "id": "P6",
+            "name": "Partenaire Engagé",
+            "type": "principal",
+            "fondements": "Attachement sécurisé – Engagement ventral – SEEKING dominant.",
+            "obs": "Dialogue ouvert, flexibilité, propositions.",
+            "non_obs": "Sécurité relationnelle de base.",
+            "declencheurs": "Peu (sauf si agent en mobilisation).",
+            "priority": "A² direct.",
+            "script": "On co-construit le plan final ensemble.",
+            "self_reg": "C’est la cible de toute interaction. Maintenir la transparence."
+        },
+        {
+            "id": "P7",
+            "name": "Surmené Matriciel (L’Épuisé des Deux Fronts)",
+            "type": "complémentaire",
+            "fondements": "Attachement anxieux/désorganisé – Neuroception immobilisation – PANIC/GRIEF chronique – BIS très dominant.",
+            "obs": "Réponses tardives ou minimalistes, ton las, soupirs, reports fréquents, absentéisme discret, emails très courts.",
+            "non_obs": "Peur de ne pas être à la hauteur des deux hiérarchies, charge allostérique maximale, sentiment d’être broyé.",
+            "declencheurs": "Nouveau reporting mensuel siège en plus du closing local, audit en pic d’activité, demande urgente du siège pendant bouclage local.",
+            "priority": "R lent + L (libération) + A² très concret.",
+            "script": "Je vois que vous êtes tiré dans tous les sens entre le siège et le terrain. On va alléger ça ensemble : je vous propose de supprimer X et de garder seulement Y en version light. Quelle priorité on met en premier pour vous ?",
+            "self_reg": "Son épuisement n’est pas contre moi, c’est le système matriciel qui le broie. Je dois lui redonner de l’air, pas de la charge."
+        },
+        {
+            "id": "P8",
+            "name": "Stratège Politique (Le Joueur d’Échecs)",
+            "type": "complémentaire",
+            "fondements": "Attachement évitant + calcul – Position OK/Pas OK – RAGE froide + SEEKING stratégique – BAS très dominant.",
+            "obs": "Réponses indirectes, copies cachées, alliances avec d’autres filiales, retard volontaire, « je vais en parler au Comex », sourire poli + non-dit.",
+            "non_obs": "Calcul permanent de son pouvoir et visibilité, protection forte de son territoire.",
+            "declencheurs": "Nouvelle politique Achats/Contrôle touchant son pouvoir local, demande de mutualisation, projet transversal risquant de réduire son autonomie.",
+            "priority": "R (reconnaissance influence) + E transparent + L (autonomie stratégique).",
+            "script": "Je sais que vous avez une vision très fine du terrain et un réseau solide dans le groupe. Je veux que cette décision renforce votre position, pas l’affaiblisse. Voici les deux scénarios… lequel vous permet de garder le levier local que vous jugez important ?",
+            "self_reg": "Son jeu politique protège son territoire, pas moi personnellement. Je dois lui donner un rôle visible dans la solution."
+        }
+    ],
+    "rela2_table": [{
+            "profil": "P1 Protecteur du Silo",
+            "priorite": "R + L",
+            "ecueil": "Imposer sans marge",
+            "script": "« Je vois que vous avez déjà optimisé… »"
+        },
+        {
+            "profil": "P2 Méfiant du Siège",
+            "priorite": "E + A²",
+            "ecueil": "Manque de transparence",
+            "script": "« Voici exactement pourquoi… »"
+        },
+        {
+            "profil": "P3 Désengagé Silencieux",
+            "priorite": "R lent + A²",
+            "ecueil": "Pression supplémentaire",
+            "script": "« Prenez le temps de me dire… »"
+        },
+        {
+            "profil": "P4 Défenseur de Statut",
+            "priorite": "R public + L",
+            "ecueil": "Remettre en cause son rôle",
+            "script": "« Votre vision locale est clé… »"
+        },
+        {
+            "profil": "P5 Résistant Réactif",
+            "priorite": "Couche 0 + L immédiat",
+            "ecueil": "Argumenter dans la chaleur",
+            "script": "« On règle ça maintenant… »"
+        },
+        {
+            "profil": "P6 Partenaire Engagé",
+            "priorite": "A² direct",
+            "ecueil": "Sur-contrôler",
+            "script": "« On co-construit le plan final… »"
+        },
+        {
+            "profil": "P7 Surmené Matriciel",
+            "priorite": "R lent + L + A²",
+            "ecueil": "Ajouter de la charge",
+            "script": "« On va alléger ça ensemble… »"
+        },
+        {
+            "profil": "P8 Stratège Politique",
+            "priorite": "R influence + L",
+            "ecueil": "Ignorer son pouvoir",
+            "script": "« Je veux renforcer votre position… »"
+        }
+    ],
+    "modules": {
+        "superieur": {
+            "intro": "Le supérieur hiérarchique est soumis aux mêmes lois neurobiologiques. Le protocole RELA² s’applique en version courte ascendante.",
+            "script_entree": "Je vois que ce sujet est important pour le groupe. Voici comment je propose d’avancer tout en tenant compte de tes priorités.",
+            "matrice": [
+                "Quand le supérieur est en mobilisation : R + pause métacognitive.",
+                "Quand impasse : L (proposer deux options) + A²."
+            ],
+            "regulation": "Expiration 4-6 + reformulation « Son exigence est celle du groupe, pas une attaque personnelle. »"
+        },
+        "contagion": {
+            "v1": "Ascendante (filiale → siège) : Désynchronisation intentionnelle du rythme, ancrage corporel, réinterprétation cognitive rapide, régulation vagale en temps réel.",
+            "v2": "Latérale (entre filiales / comités) : Isolation de l’échange, signal de normalisation vers le comité, injection de signal de sécurité collectif.",
+            "v3": "Descendante (siège → équipes) : Reset facial entre réunions, protocole inter-réunion (silence 2-3 s), signal de récupération vers les collègues."
+        },
+        "couche0_10min": [
+            "Avant appel ou comité : Respiration 4-6, ancrage sensoriel (pieds au sol), intention relationnelle (« Je suis là pour réduire l’erreur prédictive »).",
+            "Pendant : Expiration discrète, relâchement épaules, ralentissement débit vocal.",
+            "Après : Reset facial, débrief cognitif court, mouvement physique bref."
+        ],
+        "postes_blocage": [
+            "Absence de reconnaissance de l’effort local",
+            "Ton défensif ou contrôle excessif",
+            "« C’est la règle groupe » sans explication du pourquoi",
+            "Non-respect du statut et de l’influence locale",
+            "Exposition publique des écarts sans proposition de solution concrète"
+        ],
+        "exercices": [
+            "Étape 1 : Version non régulée (role-play spontané).",
+            "Étape 2 : Application RELA² pure.",
+            "Étape 3 : Simulation avec supérieur hiérarchique.",
+            "Étape 4 : Simulation contagion latérale en comité.",
+            "Étape 5 : Scan ARC-5 + profils (8 profils).",
+            "Étape 6 : Gestion d’un participant qui s’emballe (utiliser l’incident comme matériel pédagogique)."
+        ],
+        "scenarios": [{
+                "name": "Nouveau reporting Achats",
+                "desc": "Le Groupe demande un nouveau reporting mensuel sur les économies réalisées. Un DG conteste, arguant surcharge."
+            },
+            {
+                "name": "Audit Contrôle en pic d’activité filiale",
+                "desc": "Audit annoncé pendant un closing mensuel. Contrôleur local débordé."
+            },
+            {
+                "name": "Demande de mutualisation fournisseurs",
+                "desc": "Panel fournisseurs unique imposé. DG refuse (fournisseurs historiques)."
+            },
+            {
+                "name": "Conflit de priorité avec N+1",
+                "desc": "Reporting urgent demandé pendant déploiement terrain."
+            },
+            {
+                "name": "DG en mode Surmené Matriciel",
+                "desc": "DG ne répond plus, retards aux comités, semble éteint."
+            },
+            {
+                "name": "DG en mode Stratège Politique",
+                "desc": "Réponses avec copies cachées, contourne demandes via Comex."
+            },
+            {
+                "name": "Comité de pilotage tendu",
+                "desc": "Réunion multi-profils sur projet transverse."
+            },
+            {
+                "name": "Échange mail bloquant avec copie DG Groupe",
+                "desc": "Réponse sèche avec copie hiérarchique."
+            }
+        ],
+        "indicateurs": [
+            "Validation émotionnelle et reconnaissance",
+            "Libération d’autonomie proposée",
+            "Durée de résolution des blocages",
+            "Lecture et adaptation aux profils",
+            "Application RELA² et RELAY hiérarchique",
+            "Détection et interruption de la contagion",
+            "Récupération post-interaction"
+        ],
+        "competences": [
+            "Gérer l’erreur prédictive sociale",
+            "Réduire l’énergie libre relationnelle",
+            "Protéger l’identité et l’autonomie locale",
+            "Stabiliser son propre système nerveux (Couche 0)",
+            "Lire et s’adapter aux huit profils",
+            "Intervenir en triade et limiter la contagion matricielle"
+        ]
+    },
+    "scoring_model": {
+        "note": "Ce scoring est un repérage opérationnel basé sur indices observables. Il ne constitue pas un diagnostic psychologique.",
+        "signals": [{
+                "key": "directive_tone",
+                "label": "Ton directif / impératif",
+                "weights": {
+                    "P1": 3,
+                    "P4": 2,
+                    "P8": 1
+                }
+            },
+            {
+                "key": "interruptions",
+                "label": "Interrompt fréquemment / impose le rythme",
+                "weights": {
+                    "P1": 3,
+                    "P4": 2,
+                    "P5": 1
+                }
+            },
+            {
+                "key": "territory_phrase",
+                "label": "« Chez nous ça marche autrement » / défense du local",
+                "weights": {
+                    "P1": 4,
+                    "P8": 1
+                }
+            },
+            {
+                "key": "repeated_questions",
+                "label": "Questions répétées / recherche de validation",
+                "weights": {
+                    "P2": 4,
+                    "P7": 1
+                }
+            },
+            {
+                "key": "anxious_tone",
+                "label": "Ton anxieux / inquiétude visible",
+                "weights": {
+                    "P2": 3,
+                    "P7": 1
+                }
+            },
+            {
+                "key": "silence_withdrawal",
+                "label": "Silence prolongé / retrait / réponses brèves",
+                "weights": {
+                    "P3": 4,
+                    "P7": 2
+                }
+            },
+            {
+                "key": "status_reference",
+                "label": "Référence au rôle/statut / demande d’arbitrage",
+                "weights": {
+                    "P4": 4,
+                    "P8": 2
+                }
+            },
+            {
+                "key": "cc_hierarchy",
+                "label": "Copies hiérarchiques / « COMEX » / alliances",
+                "weights": {
+                    "P8": 4,
+                    "P4": 2
+                }
+            },
+            {
+                "key": "sudden_outburst",
+                "label": "Explosion à chaud / volume soudain",
+                "weights": {
+                    "P5": 4
+                }
+            },
+            {
+                "key": "big_gestures",
+                "label": "Gestuelle large / envahissante",
+                "weights": {
+                    "P5": 3,
+                    "P1": 1
+                }
+            },
+            {
+                "key": "fatigue_signals",
+                "label": "Soupirs / ton las / reports / emails très courts",
+                "weights": {
+                    "P7": 4,
+                    "P3": 1
+                }
+            },
+            {
+                "key": "open_dialogue",
+                "label": "Dialogue ouvert / flexibilité / propositions",
+                "weights": {
+                    "P6": 4
+                }
+            }
+        ]
+    }
+}
